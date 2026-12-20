@@ -9,11 +9,6 @@ window.PROJECT_VISUALS = {
       "src": "assets/project-work/fraud-model-comparison.webp",
       "caption": "Performance comparison of classification models — original model report, p. 5",
       "alt": "Performance table comparing classification models"
-    },
-    {
-      "src": "assets/project-work/fraud-07.webp",
-      "caption": "Model evaluation output — supporting report page",
-      "alt": "Original model evaluation curves and explanatory text"
     }
   ],
   "segments": [
@@ -26,28 +21,18 @@ window.PROJECT_VISUALS = {
       "src": "assets/project-work/segments-five-cluster-profile.webp",
       "caption": "Five-cluster customer profile with purchase rates — original report, p. 15",
       "alt": "Cluster group profile and organic purchase rate table"
-    },
-    {
-      "src": "assets/project-work/segments-27.webp",
-      "caption": "SAS Visual Analytics clustering results — original appendix, p. 27",
-      "alt": "Screenshots from SAS Visual Analytics of clustering outputs"
     }
   ],
   "kettle": [
     {
       "src": "assets/project-work/kettle-tiktok-example.webp",
-      "caption": "TikTok creative example documented in the proposed campaign report, p. 14",
+      "caption": "Proposed TikTok creative example from the campaign report (engagement numbers are illustrative, not actual results)",
       "alt": "Kettle Gourmet video creative example from campaign submission"
     },
     {
       "src": "assets/project-work/kettle-10.webp",
       "caption": "Competitor and social media analysis — submitted report, p. 10",
       "alt": "Kettle Gourmet social media competitor analysis"
-    },
-    {
-      "src": "assets/project-work/kettle-12.webp",
-      "caption": "Campaign planning and approach — submitted group proposal, p. 12",
-      "alt": "Kettle Gourmet six-month content strategy proposal evidence"
     }
   ],
   "pasar": [
@@ -81,11 +66,6 @@ window.PROJECT_VISUALS = {
       "alt": "Keyword ranking table and search intent analysis for The Ordinary"
     },
     {
-      "src": "assets/project-work/ordinary-05.webp",
-      "caption": "Search visibility and traffic evidence — project submission",
-      "alt": "Search visibility analysis for The Ordinary"
-    },
-    {
       "src": "assets/project-work/ordinary-09.webp",
       "caption": "Proposed PPC keyword strategy — project submission",
       "alt": "The Ordinary paid search keyword strategy"
@@ -101,11 +81,6 @@ window.PROJECT_VISUALS = {
       "src": "assets/project-work/ai-jobs-05.webp",
       "caption": "Original assignment / page 5",
       "alt": "ai-jobs original submitted project page 5"
-    },
-    {
-      "src": "assets/project-work/ai-jobs-07.webp",
-      "caption": "Original assignment / page 7",
-      "alt": "ai-jobs original submitted project page 7"
     }
   ],
   "cocacola": [
@@ -120,13 +95,7 @@ window.PROJECT_VISUALS = {
       "alt": "cocacola original submitted project page 10"
     }
   ],
-  "turnaround": [
-    {
-      "src": "assets/project-covers/turnaround.webp",
-      "caption": "Editorial summary of the R-based business analysis project",
-      "alt": "R business analysis project overview"
-    }
-  ],
+  "turnaround": [],
   "ningbo": [
     {
       "src": "assets/project-work/ningbo-03.webp",
@@ -146,11 +115,17 @@ window.PROJECT_VISUALS = {
       "alt": "VRIO resources and capabilities of Al Khamees Glass from group analysis"
     }
   ],
-  "asos": [
-    {
-      "src": "assets/project-work/asos-framework.webp",
-      "caption": "Framework summary based on academic case study (not an assignment screenshot)",
-      "alt": "ASOS / RETENTION"
-    }
-  ]
+  "asos": []
+};
+
+window.PROJECT_THUMBS = {
+  "segments": "assets/project-thumbnails/segments.webp",
+  "cocacola": "assets/project-thumbnails/cocacola.webp",
+  "ordinary": "assets/project-thumbnails/ordinary.webp",
+  "kettle": "assets/project-thumbnails/kettle.webp",
+  "pasar": "assets/project-thumbnails/pasar.webp",
+  "fraud": "assets/project-thumbnails/fraud.webp",
+  "ai-jobs": "assets/project-thumbnails/ai-jobs.webp",
+  "ningbo": "assets/project-thumbnails/ningbo.webp",
+  "mizu": "assets/project-thumbnails/mizu.webp"
 };
