@@ -1,40 +1,28 @@
-# Muhammad Zukhraf — Business Analytics & Digital Marketing Portfolio
+# Zukhraf Portfolio / premium update
 
-A static website for GitHub Pages. Designed around the real Monash/JIC resume, academic project work, certificates and photographs.
+This update uses a dark charcoal, lime and restrained red design.
 
-## Published address
+## Upload to your existing GitHub Desktop repository
+1. Extract the **UPDATE** ZIP.
+2. Choose Repository > Show in Explorer in GitHub Desktop.
+3. Copy **the contents** of the extracted update into the repository root. Replace matching files and keep the existing assets folder.
+4. Commit the changes and click Push origin.
+5. Open https://minajv06.github.io/Zukhraf/ and hard refresh with Ctrl + Shift + R.
 
-GitHub repository: `minajv06/Zukhraf`  
-GitHub Pages site: `https://minajv06.github.io/Zukhraf/`
+## Enable Send message and the thank-you page
+The form works with Formspree, but delivery is NOT activated until you connect your own Formspree form.
+1. Create a free form at https://formspree.io and verify its receiving email address.
+2. Copy just the ID from the endpoint, e.g. https://formspree.io/f/xyzabcde means `xyzabcde`.
+3. Open `site-config.js` and set `formspreeId: 'xyzabcde',` using your real ID. Do not put API secret keys in this public repository.
+4. Commit and push that change.
+5. Submit a real test message. A successful Formspree response opens `thank-you.html`. A failed submission stays on the form with an error.
 
-All internal navigation uses relative links so the website also works if ownership or repository name changes. After a transfer, update SEO URLs in the HTML files, sitemap.xml, and robots.txt.
+Until Formspree is connected, Send message opens an email draft. It does NOT display a fake sent confirmation.
 
-## Editing content
-
-- `app.js`: page layouts, visual copy, navigation and interactions.
-- `data.js`: project case studies, experience and skills.
-- `visual-map.js`: project-gallery images and project card thumbnails.
-- `certificates-data.js`: credentials library.
-- `styles.css`: design, spacing, contrast and responsive styling.
-- `site-config.js`: resume path, WhatsApp visibility, optional Formspree public form ID. Do NOT store secret API keys in this repository.
-- `assets/photos/`: photos used on the homepage, about page and contact page.
-- `assets/project-thumbnails/`: readable cropped previews made from the supplied project visuals.
-- `assets/project-work/`: full original project evidence and clearly described summaries.
-- `assets/certificates/` and `assets/certificate-previews/`: credential downloads and previews.
-- `downloads/Muhammad_Zukhraf_Resume.pdf`: the supplied 2026 two-page resume.
-
-## What is interactive?
-
-- Project category filters, keyword search and sorting.
-- Project selector by discipline on the homepage.
-- Full-screen image viewing for project evidence.
-- Certificate category filters, search and preview/PDF access.
-- Site-wide search (top navigation / Ctrl+K).
-- Responsive mobile navigation.
-- Contact form opens the visitor's mail app until a Formspree form ID is connected. Do not claim mail was sent when using email fallback.
-
-Some project image slots deliberately remain labelled as future additions rather than using imaginary screenshots. Academic recommendations and proposed campaigns are presented as proposals, not live results.
-
-## Update instructions
-
-See `HOW_TO_UPDATE_NOW.txt` in the ZIP or follow instructions in the conversation. Unzip the patch and copy its contents directly over the existing GitHub Desktop local repository folder. Commit and Push origin. Delete the two obsolete photos mentioned in the update instructions.
+## Content
+- The second About photo is restored to the provided smiling snake photo.
+- The yellow-shirt photo stays excluded.
+- Course program cards are explicitly styled and skills tags use contrast-safe colors.
+- The Contact, Certificates and Resume sections remain intact.
+- All navigation requires explicit user click.
+- No real-world campaign results were invented.
